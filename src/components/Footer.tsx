@@ -40,7 +40,7 @@ export default function Footer() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
                         {/* Brand info */}
                         <div>
-                            <div className="text-2xl font-bold text-[#0A1F44]">Infotek</div>
+                            <div className="text-2xl font-bold text-[#0A1F44]">Nexora</div>
                             <p className="mt-3 text-sm text-[#6B7280] max-w-xs">
                                 Modern IT solutions for teams—from infrastructure to apps—built for reliability, security, and scale.
                             </p>
