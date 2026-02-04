@@ -55,7 +55,7 @@ export default function Careers() {
                                     </div>
                                     <button
                                         onClick={() => openJob(job)}
-                                        className="inline-flex items-center gap-2 rounded-full bg-[#E11D48] text-white px-4 py-2 text-sm font-medium hover:bg-[#c91540] transition-colors"
+                                        className="inline-flex items-center gap-2 rounded-full bg-[#0A1F44] text-white px-4 py-2 text-sm font-medium hover:bg-[#07172E] transition-colors"
                                         aria-label="View Role"
                                     >
                                         View Role
@@ -109,7 +109,7 @@ export default function Careers() {
                             </div>
                         </div>
                         <div className="px-6 py-4">
-                            <a href="#apply" className="inline-flex rounded-full bg-[#E11D48] text-white px-6 py-3 font-semibold hover:bg-[#c91540] transition-colors">Apply Now</a>
+                            <a href="#apply" className="inline-flex rounded-full bg-[#0A1F44] text-white px-6 py-3 font-semibold hover:bg-[#07172E] transition-colors">Apply Now</a>
                         </div>
                     </div>
                 </div>
@@ -121,23 +121,23 @@ export default function Careers() {
                     <h2 className="text-2xl md:text-3xl font-semibold">Apply Now</h2>
                     <div className="mt-6 rounded-xl bg-[#0F1A2E] border border-[#1E293B] p-6 shadow-lg">
                         <form className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Full Name" />
-                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Email Address" />
-                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Phone Number" />
-                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Location" />
-                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Current Role" />
-                            <select className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white focus:outline-none focus:border-[#E11D48]">
+                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Full Name" />
+                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Email Address" />
+                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Phone Number" />
+                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Location" />
+                            <input className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Current Role" />
+                            <select className="rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white focus:outline-none focus:border-[#1E3A8A]">
                                 <option value="">Years of Experience</option>
                                 {[...Array(11)].map((_, i) => <option key={i} value={i}>{i}+</option>)}
                             </select>
                             <div className="md:col-span-2">
-                                <input type="file" className="w-full rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white focus:outline-none focus:border-[#E11D48]" />
+                                <input type="file" className="w-full rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white focus:outline-none focus:border-[#1E3A8A]" />
                             </div>
                             <div className="md:col-span-2">
-                                <textarea rows={5} className="w-full rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#E11D48]" placeholder="Cover Letter" />
+                                <textarea rows={5} className="w-full rounded-xl bg-[#0B1220] border border-[#1E293B] px-4 py-3 text-white placeholder:text-[#94A3B8] focus:outline-none focus:border-[#1E3A8A]" placeholder="Cover Letter" />
                             </div>
                             <div className="md:col-span-2">
-                                <button className="w-full rounded-full bg-[#E11D48] text-white px-6 py-3 font-semibold hover:bg-[#c91540] transition-colors">Submit Application</button>
+                                <button className="w-full rounded-full bg-[#0A1F44] text-white px-6 py-3 font-semibold hover:bg-[#07172E] transition-colors">Submit Application</button>
                             </div>
                         </form>
                     </div>

@@ -1,3 +1,5 @@
+import aboutcomimg from '../assets/images/aboutcomimg.jpg'
+
 export default function AboutUs() {
     return (
         <main className="bg-[#07172E] text-white">
@@ -5,7 +7,7 @@ export default function AboutUs() {
             <section className="relative overflow-hidden">
                 <div className="absolute inset-0">
                     <img
-                        src="https://images.unsplash.com/photo-1552581234-26160f608093?q=80&w=2000&auto=format&fit=crop&grayscale=true"
+                        src={aboutcomimg}
                         alt="Team collaboration"
                         className="w-full h-full object-cover"
                     />
@@ -134,7 +136,7 @@ export default function AboutUs() {
                     <h2 className="text-center text-2xl md:text-3xl font-bold">Company Timeline</h2>
                     <div className="relative mt-10">
                         <div className="absolute left-1/2 -translate-x-1/2 h-full w-1 bg-[#2563EB]/40" aria-hidden />
-                        <ol className="space-y-10">
+                        <ol className="space-y-12">
                             {[
                                 { year: '2018', title: 'Company Founded', desc: 'We started with a mission to bring secure, modern engineering to every team.' },
                                 { year: '2019', title: 'First Enterprise Client', desc: 'Delivered our first enterprise engagement with measurable ROI.' },
@@ -142,18 +144,18 @@ export default function AboutUs() {
                                 { year: '2023', title: 'Global Client Base Reached', desc: 'Grew to a diverse global portfolio across industries.' },
                                 { year: '2025', title: 'AI & Automation Solutions Launched', desc: 'Introduced AI-driven workflows and automation at scale.' },
                             ].map((t, i) => (
-                                <li key={t.year} className="relative grid md:grid-cols-2 gap-6 items-start">
-                                    {/* Dot */}
-                                    <span className="absolute left-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full bg-[#2563EB] ring-4 ring-[#2563EB]/20" aria-hidden />
+                                <li key={t.year} className="relative grid md:grid-cols-2 gap-6 items-center">
+                                    {/* Dot - centered on the timeline */}
+                                    <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#2563EB] ring-4 ring-[#2563EB]/20 z-10" aria-hidden />
                                     {/* Left or Right card */}
-                                    <div className={`${i % 2 === 0 ? 'md:pr-10 md:text-right' : 'md:order-2 md:pl-10'}`}>
+                                    <div className={`${i % 2 === 0 ? 'md:pr-12 md:text-right' : 'md:order-2 md:pl-12'}`}>
                                         <div className="inline-block rounded-xl bg-[#0F2A52] px-5 py-4 shadow-lg">
-                                            <div className="text-[#9CA3AF] text-sm">{t.year}</div>
-                                            <div className="mt-1 font-semibold">{t.title}</div>
+                                            <div className="text-[#2563EB] text-sm font-semibold">{t.year}</div>
+                                            <div className="mt-1 font-semibold text-white">{t.title}</div>
                                             <p className="mt-2 text-sm text-[#9CA3AF] max-w-md">{t.desc}</p>
                                         </div>
                                     </div>
-                                    <div className={`${i % 2 === 0 ? 'md:order-2 md:pl-10' : 'md:pr-10'}`} />
+                                    <div className={`${i % 2 === 0 ? 'md:order-2 md:pl-12' : 'md:pr-12'}`} />
                                 </li>
                             ))}
                         </ol>

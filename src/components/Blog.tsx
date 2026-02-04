@@ -37,7 +37,7 @@ export default function Blog() {
                         <img src={featured.image} alt={featured.title} className="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
                         <div className="absolute inset-0" style={{ background: 'linear-gradient(0deg, rgba(11,18,32,0.85) 0%, rgba(11,18,32,0.65) 50%, rgba(11,18,32,0.35) 100%)' }} />
                         <div className="relative z-10 p-6 md:p-8 h-full flex flex-col justify-end">
-                            <span className="inline-block bg-[#E11D48] text-white text-xs font-semibold px-3 py-1 rounded-full">Featured</span>
+                            <span className="inline-block bg-[#1E3A8A] text-white text-xs font-semibold px-3 py-1 rounded-full">Featured</span>
                             <h2 className="mt-3 text-2xl md:text-3xl font-bold">{featured.title}</h2>
                             <p className="mt-2 text-[#94A3B8] max-w-2xl">{featured.excerpt}</p>
                         </div>
@@ -50,12 +50,12 @@ export default function Blog() {
                 <div className="max-w-300 mx-auto px-4">
                     <div className="flex flex-wrap items-center gap-3">
                         {CATEGORIES.map(c => (
-                            <button key={c} onClick={() => setCategory(c)} className={`px-4 py-2 rounded-full border ${category === c ? 'border-[#E11D48] text-white' : 'border-[#1E293B] text-[#94A3B8]'} bg-[#0F1A2E] hover:bg-[#111C33]`}>{c}</button>
+                            <button key={c} onClick={() => setCategory(c)} className={`px-4 py-2 rounded-full border ${category === c ? 'border-[#1E3A8A] text-white' : 'border-[#1E293B] text-[#94A3B8]'} bg-[#0F1A2E] hover:bg-[#111C33]`}>{c}</button>
                         ))}
                     </div>
                     <div className="mt-4 flex flex-wrap gap-2">
                         {TAGS.map(t => (
-                            <button key={t} onClick={() => toggleTag(t)} className={`text-xs px-3 py-1 rounded-full border ${activeTags.includes(t) ? 'border-[#E11D48] text-white' : 'border-[#1E293B] text-[#94A3B8]'} bg-[#0F1A2E] hover:bg-[#111C33]`}>{t}</button>
+                            <button key={t} onClick={() => toggleTag(t)} className={`text-xs px-3 py-1 rounded-full border ${activeTags.includes(t) ? 'border-[#1E3A8A] text-white' : 'border-[#1E293B] text-[#94A3B8]'} bg-[#0F1A2E] hover:bg-[#111C33]`}>{t}</button>
                         ))}
                     </div>
                 </div>
@@ -76,7 +76,7 @@ export default function Blog() {
                                         <span className="inline-block text-xs rounded-full border border-[#1E293B] px-2.5 py-1 text-[#94A3B8]">{p.category}</span>
                                         <span className="text-xs text-[#94A3B8]">{p.date}</span>
                                     </div>
-                                    <h3 className="mt-3 font-semibold text-white group-hover:text-[#E11D48]">{p.title}</h3>
+                                    <h3 className="mt-3 font-semibold text-white group-hover:text-[#1E3A8A]">{p.title}</h3>
                                     <p className="mt-2 text-sm text-[#94A3B8]">{p.excerpt}</p>
                                     <div className="mt-4 flex items-center gap-3">
                                         <img src={p.author.avatar} alt={p.author.name} className="w-8 h-8 rounded-full object-cover" />

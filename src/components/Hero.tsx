@@ -22,7 +22,7 @@ export default function Hero({ imageSrc }: HeroProps) {
                     </p>
                     <div className="mt-7 flex flex-wrap gap-3">
                         <a href="#services" className="inline-flex bg-[#0A1F44] text-white rounded-full px-6 py-3 font-semibold shadow">Explore More</a>
-                        <a href="#contact" className="inline-flex rounded-full px-6 py-3 font-semibold border border-white text-white">Contact Us</a>
+                        <a href="#contact" className="btn-contact">Contact Us</a>
                     </div>
                 </div>
 

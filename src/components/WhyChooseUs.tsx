@@ -1,23 +1,40 @@
 export default function WhyChooseUs() {
     const cards = [
         {
-            title: 'Scalability Issues',
-            desc:
-                'As the site grows, generating HTML files can become time-consuming, leading to a poor developer experience.',
+            icon: (
+                <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6">
+                    <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM17 14v3m0 0v3m0-3h3m-3 0h-3" stroke="#1E3A8A" strokeWidth="2" strokeLinecap="round" />
+                </svg>
+            ),
+            title: 'Seamless Scalability',
+            desc: 'Our architecture grows with your business—handling traffic spikes and new features without missing a beat.',
         },
         {
-            title: 'Developer-Centric',
-            desc: 'These tools require coding skills, limiting access for non-developers.',
+            icon: (
+                <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6">
+                    <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="#1E3A8A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+            ),
+            title: 'Client-Focused Solutions',
+            desc: 'We prioritize your goals—translating business needs into intuitive, user-friendly products.',
         },
         {
-            title: 'Professional and Creative Team',
-            desc:
-                'Our expert team delivers creative solutions with a passion for elevating your brand.',
+            icon: (
+                <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#1E3A8A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+            ),
+            title: 'Professional & Creative Team',
+            desc: 'Our expert team delivers creative solutions with a passion for elevating your brand.',
         },
         {
-            title: 'Template Limitations',
-            desc:
-                "Many static site generators don’t come with pre-built templates, requiring developers to create them from scratch.",
+            icon: (
+                <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6">
+                    <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" stroke="#1E3A8A" strokeWidth="2" strokeLinecap="round" />
+                </svg>
+            ),
+            title: 'Fully Bespoke Designs',
+            desc: 'Every project is custom-crafted—no cookie-cutter templates, just solutions tailored to you.',
         },
     ]
 
@@ -26,7 +43,7 @@ export default function WhyChooseUs() {
             <div className="max-w-300 mx-auto px-4 py-24">
                 {/* Header */}
                 <div className="text-center max-w-2xl mx-auto">
-                    <h2 className="text-4xl font-bold text-[#0A1F44]">Why Choose Us ?</h2>
+                    <h2 className="text-4xl font-bold text-[#0A1F44]">Why Choose Us?</h2>
                     <p className="mt-3 text-[#6B7280]">
                         We build meaningful connections through tailored solutions, with a professional and creative team focused on
                         your success.
@@ -38,15 +55,11 @@ export default function WhyChooseUs() {
                     {cards.map((c) => (
                         <article
                             key={c.title}
-                            className="h-full rounded-2xl bg-[#F1F5FF] border border-[#D6E0FF] p-6 shadow-sm flex flex-col"
+                            className="h-full rounded-2xl bg-[#F1F5FF] border border-[#D6E0FF] p-6 shadow-sm flex flex-col transition-transform hover:-translate-y-1"
                         >
-                            {/* Mock visual */}
-                            <div className="rounded-xl h-28 bg-linear-to-br from-[#102A63]/15 to-[#1E3A8A]/10 relative overflow-hidden">
-                                <div className="absolute inset-0">
-                                    <div className="absolute left-4 top-4 h-3 w-16 rounded bg-[#102A63]/20" />
-                                    <div className="absolute left-4 top-8 h-3 w-24 rounded bg-[#1E3A8A]/15" />
-                                    <div className="absolute right-6 bottom-6 h-10 w-28 rounded-lg bg-[#102A63]/10" />
-                                </div>
+                            {/* Icon */}
+                            <div className="w-12 h-12 rounded-xl bg-[#E0E7FF] flex items-center justify-center">
+                                {c.icon}
                             </div>
 
                             {/* Title & description */}

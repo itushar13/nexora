@@ -43,7 +43,7 @@ export default function BlogDetail() {
                             <li>Key concept two</li>
                             <li>Key concept three</li>
                         </ul>
-                        <blockquote className="mt-6 border-l-4 border-[#E11D48] pl-4 text-[#94A3B8]">Design systems and solid engineering practices enable teams to scale with confidence.</blockquote>
+                        <blockquote className="mt-6 border-l-4 border-[#1E3A8A] pl-4 text-[#94A3B8]">Design systems and solid engineering practices enable teams to scale with confidence.</blockquote>
                     </article>
                     <div className="mt-10 flex flex-wrap gap-2">
                         {post.tags.map(tag => (
@@ -51,7 +51,7 @@ export default function BlogDetail() {
                         ))}
                     </div>
                     <div className="mt-8">
-                        <Link to="/blog" className="inline-flex px-4 py-2 rounded-full border border-[#E11D48] text-[#E11D48]">Back to Blog</Link>
+                        <Link to="/blog" className="inline-flex px-4 py-2 rounded-full bg-[#0A1F44] text-white hover:opacity-90">Back to Blog</Link>
                     </div>
                 </div>
             </section>

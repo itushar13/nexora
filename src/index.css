@@ -72,6 +72,43 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+/* Contact button theme styles - unified to navy theme */
+.btn-contact {
+  display: inline-flex;
+  border-radius: 9999px;
+  /* rounded-full */
+  padding: 0.75rem 1.5rem;
+  /* py-3 px-6 */
+  font-weight: 600;
+  /* font-semibold */
+  color: #ffffff;
+  background-color: #0A1F44;
+  /* Primary navy */
+  transition: background-color 150ms ease-in-out, color 150ms ease-in-out;
+}
+
+.btn-contact:hover {
+  background-color: #07172E;
+  /* Darker navy on hover */
+}
+
+.btn-contact-outline {
+  display: inline-flex;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  color: #0A1F44;
+  border: 1px solid #0A1F44;
+  background-color: transparent;
+  transition: background-color 150ms ease-in-out, color 150ms ease-in-out, border-color 150ms ease-in-out;
+}
+
+.btn-contact-outline:hover {
+  color: #ffffff;
+  background-color: #0A1F44;
+  border-color: #07172E;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;

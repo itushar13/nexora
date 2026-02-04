@@ -16,7 +16,7 @@ type ServiceData = {
 }
 
 const DOT = (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="#E11D48" xmlns="http://www.w3.org/2000/svg">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#1E3A8A" xmlns="http://www.w3.org/2000/svg">
         <circle cx="12" cy="12" r="6" />
     </svg>
 )
@@ -185,7 +185,7 @@ export default function ServiceDetail() {
                 <div className="max-w-300 mx-auto px-4 py-16 md:py-20">
                     <div className="text-[#94A3B8] text-sm">Home / Services / {data.name}</div>
                     <div className="mt-3 inline-flex items-center gap-2">
-                        <span className="inline-block h-2 w-2 rounded-full bg-[#E11D48]" />
+                        <span className="inline-block h-2 w-2 rounded-full bg-[#1E3A8A]" />
                         <span className="text-[#94A3B8] text-sm">Premium Service</span>
                     </div>
                     <div className="mt-3 grid grid-cols-1 md:grid-cols-[1fr,420px] gap-6 items-center">
@@ -193,7 +193,7 @@ export default function ServiceDetail() {
                             <h1 className="text-[52px] md:text-[56px] font-bold leading-tight">{data.name}</h1>
                             <p className="mt-2 text-[#94A3B8] text-lg max-w-2xl">{data.valueProp}</p>
                             <div className="mt-6 flex gap-3">
-                                <Link to="/contact" className="inline-flex px-5 py-2.5 rounded-full bg-[#E11D48] text-white font-semibold">Get a Quote</Link>
+                                <Link to="/contact" className="btn-contact px-5 py-2.5">Get a Quote</Link>
                             </div>
                         </div>
                         <div className="relative h-60 md:h-75 rounded-2xl overflow-hidden">
@@ -254,7 +254,7 @@ export default function ServiceDetail() {
                             <div key={step} className="flex flex-col items-center text-center">
                                 <div className="relative">
                                     <div className="flex items-center justify-center w-12 h-12 rounded-full bg-[#111C33] border border-[#1E293B]">
-                                        <span className="font-bold text-[#E11D48]">{i + 1}</span>
+                                        <span className="font-bold text-[#1E3A8A]">{i + 1}</span>
                                     </div>
                                 </div>
                                 <div className="mt-3 text-sm font-medium">{step}</div>
@@ -277,7 +277,7 @@ export default function ServiceDetail() {
                             <details key={idx} className="group">
                                 <summary className="list-none cursor-pointer p-5 flex items-center justify-between">
                                     <span className="font-semibold">{f.q}</span>
-                                    <span className="text-[#94A3B8] group-open:text-[#E11D48]">▾</span>
+                                    <span className="text-[#94A3B8] group-open:text-[#1E3A8A]">▾</span>
                                 </summary>
                                 <div className="px-5 pb-5 text-[#94A3B8]">
                                     {f.a}
@@ -294,8 +294,8 @@ export default function ServiceDetail() {
                     <h2 className="text-[32px] md:text-[36px] font-semibold">Ready to Get Started with {data.name}?</h2>
                     <p className="mt-2 text-[#94A3B8]">Tell us about your goals — we\'ll craft a plan that fits.</p>
                     <div className="mt-6 flex items-center justify-center gap-4">
-                        <Link to="/contact" className="inline-flex px-5 py-2.5 rounded-full bg-[#E11D48] text-white font-semibold">Contact Us</Link>
-                        <Link to="/contact" className="inline-flex px-5 py-2.5 rounded-full border border-[#E11D48] text-[#E11D48] font-semibold">Request a Quote</Link>
+                        <Link to="/contact" className="btn-contact px-5 py-2.5">Contact Us</Link>
+                        <Link to="/contact" className="btn-contact-outline px-5 py-2.5">Request a Quote</Link>
                     </div>
                 </div>
             </section>

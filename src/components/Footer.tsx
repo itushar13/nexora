@@ -24,7 +24,7 @@ export default function Footer() {
                                         placeholder="Enter your email"
                                         className="flex-1 px-5 py-3 outline-none text-[#0A1F44] placeholder-[#6B7280]"
                                     />
-                                    <button type="submit" className="m-1 rounded-full bg-[#1E3A8A] text-white px-5 py-2 font-medium hover:bg-[#193277] transition-colors">
+                                    <button type="submit" className="m-1 rounded-full bg-[#0A1F44] text-white px-5 py-2 font-semibold hover:bg-[#07172E] transition-colors">
                                         Subscribe
                                     </button>
                                 </div>
@@ -91,7 +91,7 @@ export default function Footer() {
                         {/* Contact */}
                         <div>
                             <div className="font-semibold text-[#0A1F44]">Contact Us</div>
-                            <button className="mt-4 inline-flex rounded-full bg-[#0A1F44] text-white px-5 py-2 font-medium hover:bg-[#07172E] transition-colors">
+                            <button className="mt-4 btn-contact">
                                 Get in touch
                             </button>
                         </div>

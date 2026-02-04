@@ -1,17 +1,19 @@
+import aboutcomimg from '../assets/images/aboutcomimg.jpg'
+
 export default function AboutCompany() {
     return (
         <section aria-label="About Company" className="bg-white">
-            <div className="max-w-[1200px] mx-auto px-4 py-24">
+            <div className="max-w-300 mx-auto px-4 py-24">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
                     {/* Left: Image Collage */}
                     <div className="relative motion-safe:animate-[fade-up_0.6s_ease-out_100ms]">
-                        <div className="relative inline-block">
+                        <div className="relative inline-block mx-auto">
                             {/* Top image */}
-                            <div className="relative z-10 shadow-xl rounded-2xl overflow-hidden">
+                            <div className="relative z-10 shadow-xl rounded-2xl overflow-hidden w-full max-w-140 mx-auto aspect-16/10">
                                 <img
-                                    src="https://images.unsplash.com/photo-1529336953121-bfc93f03cb48?q=80&w=1200&auto=format&fit=crop"
+                                    src={aboutcomimg}
                                     alt="Team working in modern office"
-                                    className="w-full aspect-[16/10] object-cover"
+                                    className="absolute inset-0 h-full w-full object-cover"
                                 />
                                 {/* Experience badge */}
                                 <div className="absolute -top-4 -right-4 bg-[#0A1F44] text-white rounded-2xl px-6 py-4 text-center shadow-lg">
@@ -20,11 +22,11 @@ export default function AboutCompany() {
                                 </div>
                             </div>
                             {/* Bottom image, overlapping */}
-                            <div className="mt-6 ml-12 shadow-xl rounded-2xl overflow-hidden">
+                            <div className="relative mt-6 margin shadow-xl rounded-2xl overflow-hidden w-full max-w-140 aspect-16/10">
                                 <img
-                                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop"
+                                    src={aboutcomimg}
                                     alt="Collaborative meeting"
-                                    className="w-full aspect-[16/10] object-cover"
+                                    className="absolute inset-0 h-full w-full object-cover"
                                 />
                             </div>
                         </div>
@@ -72,10 +74,10 @@ export default function AboutCompany() {
 
             {/* Bottom stats bar */}
             <div className="bg-[#0A1F44] py-10">
-                <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-white">
+                <div className="max-w-300 mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-white">
                     {[
                         { num: '40+', label: 'Years of Experience' },
-                        { num: '200+', label: 'Complete project' },
+                        { num: '200+', label: 'Completed Projects' },
                         { num: '68+', label: 'Team Members' },
                         { num: '99+', label: 'Total Award Wins' },
                     ].map((s) => (

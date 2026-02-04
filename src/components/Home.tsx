@@ -4,6 +4,7 @@ import Testimonials from './Testimonials'
 import TrustedPartners from './TrustedPartners'
 import CTASection from './CTASection'
 import workingImg from '../assets/images/wrking.jpg'
+import aboutcomimg from '../assets/images/aboutcomimg.jpg'
 
 export default function Home() {
     const heroImg = workingImg
@@ -26,7 +27,7 @@ export default function Home() {
                         </p>
                         <div className="mt-7 flex flex-wrap gap-3">
                             <a href="#services" className="inline-flex bg-[#0A1F44] text-white rounded-full px-6 py-3 font-semibold shadow">Explore More</a>
-                            <a href="#contact" className="inline-flex rounded-full px-6 py-3 font-semibold border border-white text-white">Contact Us</a>
+                            <a href="#contact" className="btn-contact">Contact Us</a>
                         </div>
                     </div>
 
@@ -58,11 +59,11 @@ export default function Home() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
                         {/* Left: Image Collage */}
                         <div className="relative motion-safe:animate-[fade-up_0.6s_ease-out_100ms]">
-                            <div className="relative inline-block">
+                            <div className="relative inline-block mx-auto">
                                 {/* Top image */}
-                                <div className="relative z-10 shadow-xl rounded-2xl overflow-hidden">
+                                <div className="relative z-10 shadow-xl rounded-2xl overflow-hidden w-140 mx-auto">
                                     <img
-                                        src="https://images.unsplash.com/photo-1529336953121-bfc93f03cb48?q=80&w=1200&auto=format&fit=crop"
+                                        src={aboutcomimg}
                                         alt="Team working in modern office"
                                         className="w-full aspect-16/10 object-cover"
                                     />
@@ -73,9 +74,9 @@ export default function Home() {
                                     </div>
                                 </div>
                                 {/* Bottom image, overlapping */}
-                                <div className="mt-6 ml-12 shadow-xl rounded-2xl overflow-hidden">
+                                <div className="mt-6 shadow-xl rounded-2xl overflow-hidden w-140">
                                     <img
-                                        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop"
+                                        src={aboutcomimg}
                                         alt="Collaborative meeting"
                                         className="w-full aspect-16/10 object-cover"
                                     />
@@ -128,7 +129,7 @@ export default function Home() {
                     <div className="max-w-300 mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-white">
                         {[
                             { num: '40+', label: 'Years of Experience' },
-                            { num: '200+', label: 'Complete project' },
+                            { num: '200+', label: 'Compeleted Projects' },
                             { num: '68+', label: 'Team Members' },
                             { num: '99+', label: 'Total Award Wins' },
                         ].map((s) => (
