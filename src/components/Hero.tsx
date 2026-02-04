@@ -1,7 +1,10 @@
+import workingImg from '../assets/images/wrking.jpg'
+
 type HeroProps = { imageSrc?: string }
 
 export default function Hero({ imageSrc }: HeroProps) {
-    const img = imageSrc || 'https://images.unsplash.com/photo-1529336953121-bfc93f03cb48?q=80&w=1600&auto=format&fit=crop'
+    // Prefer local bundled asset; allow override via prop
+    const img = imageSrc || workingImg
 
     return (
         <section aria-label="Hero" className="relative bg-linear-to-r from-[#0A1F44] to-[#102A63]">

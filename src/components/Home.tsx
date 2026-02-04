@@ -3,9 +3,10 @@ import WhyChooseUs from './WhyChooseUs'
 import Testimonials from './Testimonials'
 import TrustedPartners from './TrustedPartners'
 import CTASection from './CTASection'
+import workingImg from '../assets/images/wrking.jpg'
 
 export default function Home() {
-    const heroImg = 'https://images.unsplash.com/photo-1529336953121-bfc93f03cb48?q=80&w=1600&auto=format&fit=crop'
+    const heroImg = workingImg
 
     return (
         <div id="home">

@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import type { FocusEvent as ReactFocusEvent } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import './Header.css'
-import logoHeader from '../assets/images/logoheader.png'
+import logoHeader from '../assets/images/logoheader1.png'
 
 type ServiceItem = {
     title: string
@@ -95,7 +95,7 @@ export default function Header() {
             <div className="nav-bar">
                 <Link className="brand" to="/" aria-label="Home" onClick={() => setActive('home')}>
                     <img src={logoHeader} alt="Company logo" className="brand-logo" />
-                    <span className="ml-2 font-extrabold text-[#0A1F44]">infotek</span>
+
                 </Link>
 
                 <nav className="nav-links" aria-label="Main navigation">
